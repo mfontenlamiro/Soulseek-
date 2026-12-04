@@ -19,3 +19,8 @@ if not defined EXE (
 )
 
 start "" "%EXE%" -style fusion -platform windows:darkmode=2 -stylesheet "%QSS%"
+
+rem Barra de titulo oscura (la dibuja Windows, no Qt)
+if exist "%~dp0dark-titlebar.ps1" (
+  start "" /min powershell -NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File "%~dp0dark-titlebar.ps1"
+)

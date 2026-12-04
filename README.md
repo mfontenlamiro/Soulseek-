@@ -13,13 +13,14 @@ siempre (no hace falta ponerlos en ningún archivo de aquí).
 |---|---|
 | `dark.qss` | El tema oscuro |
 | `SoulseekQt-Dark.bat` | Lanzador para Windows |
+| `dark-titlebar.ps1` | Windows: pone oscura la barra de título (la usa el `.bat`) |
 | `soulseekqt-dark.sh` | Lanzador para macOS y Linux |
 
 ## Uso
 
 1. Instala SoulseekQt desde la web oficial (https://www.slsknet.org) si no lo tienes.
 2. Descarga este repo (botón **Code → Download ZIP**) y descomprímelo.
-3. Mantén `dark.qss` en la misma carpeta que el lanzador.
+3. Mantén `dark.qss` (y en Windows también `dark-titlebar.ps1`) en la misma carpeta que el lanzador.
 
 **Windows:** doble clic en `SoulseekQt-Dark.bat`. Busca SoulseekQt en
 `Program Files`, `Program Files (x86)` y `AppData\Local\Programs`. Si lo tienes
@@ -41,6 +42,17 @@ chmod +x soulseekqt-dark.sh SoulseekQt*.AppImage
 
 Cierra SoulseekQt antes de abrirlo con el lanzador (si ya está abierto en la
 bandeja, el tema no se aplica a esa instancia).
+
+## Barra de título (Windows)
+
+La barra de arriba (con el nombre de la ventana y los botones de minimizar/cerrar)
+la dibuja Windows, no SoulseekQt, así que el `.qss` no puede cambiarla. El `.bat`
+lanza en segundo plano `dark-titlebar.ps1`, que le pide a Windows que la pinte
+oscura en todas las ventanas de SoulseekQt y se cierra solo cuando cierras SoulseekQt.
+En Windows 11 queda del mismo color que el resto del tema; en Windows 10 queda negra.
+
+Si no cambia, prueba también: **Configuración → Personalización → Colores →
+Elegir el modo de aplicación predeterminado: Oscuro**.
 
 ## Personalizar
 
