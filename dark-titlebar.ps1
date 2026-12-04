@@ -49,8 +49,8 @@ public static class DarkTitleBar {
 }
 "@
 
-$caption = 0x00221F1E   # #1e1f22 (mismo fondo que dark.qss)
-$text    = 0x00DCDCDC   # #dcdcdc
+$caption = 0x00181616   # #161618 (mismo fondo que dark.qss)
+$text    = 0x00F7F5F5   # #f5f5f7
 
 # Esperar hasta 60 s a que SoulseekQt arranque
 $deadline = (Get-Date).AddSeconds(60)

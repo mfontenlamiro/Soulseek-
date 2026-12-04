@@ -1,4 +1,4 @@
-# SoulseekQt — Dark Mode
+# SoulseekQt — Modern Dark
 
 SoulseekQt es de código cerrado y no trae modo oscuro. Pero es una app Qt, y
 Qt permite cargar un *stylesheet* al arrancar (`-stylesheet archivo.qss`).
@@ -56,9 +56,16 @@ Elegir el modo de aplicación predeterminado: Oscuro**.
 
 ## Personalizar
 
-**Tipografía:** al principio de `dark.qss` hay un bloque `TIPOGRAFÍA`. Cambia
-`font-family` por el nombre de cualquier fuente instalada (p. ej. `"Inter"`,
-`"Calibri"`, `"Cascadia Code"`) y `font-size` por el tamaño que quieras.
+**Tipografía:** el tema usa la primera fuente instalada de esta lista:
+`SF Pro` → `Inter` → `Segoe UI Variable` → `Segoe UI`.
+
+- **SF Pro** es de Apple y no se puede incluir aquí: su licencia solo permite
+  usarla en dispositivos Apple. En un Mac ya está instalada; en Windows tendrías
+  que instalarla tú bajo tu responsabilidad.
+- **Inter** (gratis, licencia libre: https://rsms.me/inter/) es casi idéntica a
+  SF Pro. Descárgala, abre los `.ttf` → *Instalar*, y el tema la usará sola.
+
+Para cambiar el tamaño, edita `font-size` en el bloque `TIPOGRAFÍA` de `dark.qss`.
 
 **Colores:**
 Edita los colores en `dark.qss` (por ejemplo `#3d6fb4` es el azul de selección,
