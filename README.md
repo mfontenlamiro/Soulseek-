@@ -67,9 +67,8 @@ Elegir el modo de aplicación predeterminado: Oscuro**.
 
 Para cambiar el tamaño, edita `font-size` en el bloque `TIPOGRAFÍA` de `dark.qss`.
 
-**Colores:**
-Edita los colores en `dark.qss` (por ejemplo `#3d6fb4` es el azul de selección,
-`#1e1f22` el fondo) y vuelve a lanzar.
+**Colores:** la paleta completa está al principio de `dark.qss`. Con *Buscar y
+reemplazar* puedes cambiar un color en todo el tema (p. ej. el acento `#0a84ff`).
 
 ## Alternativas con modo oscuro nativo
 
