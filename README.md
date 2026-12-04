@@ -56,6 +56,11 @@ Elegir el modo de aplicación predeterminado: Oscuro**.
 
 ## Personalizar
 
+**Tipografía:** al principio de `dark.qss` hay un bloque `TIPOGRAFÍA`. Cambia
+`font-family` por el nombre de cualquier fuente instalada (p. ej. `"Inter"`,
+`"Calibri"`, `"Cascadia Code"`) y `font-size` por el tamaño que quieras.
+
+**Colores:**
 Edita los colores en `dark.qss` (por ejemplo `#3d6fb4` es el azul de selección,
 `#1e1f22` el fondo) y vuelve a lanzar.
 

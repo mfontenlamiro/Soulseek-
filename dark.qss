@@ -3,13 +3,24 @@
    Se carga con:  SoulseekQt -stylesheet dark.qss
    ============================================================ */
 
+/* ---------- TIPOGRAFÍA (cámbiala aquí) ----------
+   font-family: el nombre exacto de una fuente instalada en tu PC.
+     Ideas en Windows: "Segoe UI", "Segoe UI Variable", "Calibri",
+                       "Bahnschrift", "Consolas", "Cascadia Code".
+     Descargables gratis: "Inter", "Roboto", "JetBrains Mono".
+   font-size: tamaño en puntos (9pt pequeño, 10pt normal, 11pt grande).
+   ------------------------------------------------ */
+* {
+    font-family: "Segoe UI";
+    font-size: 10pt;
+}
+
 /* ---------- Base ---------- */
 QWidget {
     background-color: #1e1f22;
     color: #dcdcdc;
     selection-background-color: #3d6fb4;
     selection-color: #ffffff;
-    font-size: 9pt;
 }
 QWidget:disabled { color: #6b6b6b; }
 
